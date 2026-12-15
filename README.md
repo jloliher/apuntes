@@ -1,76 +1,54 @@
 # 📚 Repositorio de Apuntes de Tecnología
 
-¡Bienvenido/a a mi repositorio personal de apuntes y notas sobre tecnología, desarrollo de software, redes y arquitectura!
+¡Bienvenido/a a mi repositorio personal de apuntes y notas sobre tecnología, sistemas, redes y ciberseguridad!
 
-Este repositorio está organizado por **dominios tecnológicos** para facilitar la navegación y el aprendizaje estructurado.
+La idea detrás de este repositorio es ir al grano y explicar cada concepto de la forma más clara, visual y sencilla de entender posible, sin renunciar al rigor técnico. Si sientes curiosidad por alguno de estos temas, siéntete libre de curiosear y consultar lo que necesites a tu ritmo. Además, si echas en falta algún tema o te gustaría ver algún concepto explicado por aquí, **cualquier sugerencia es bienvenida** (puedes proponerla abriendo un *issue*).
+
+> 🔍 **¿Buscas un tema concreto?** Consulta el **[Índice completo de apuntes](INDICE.md)** y usa `Ctrl + F` para localizar cualquier concepto, protocolo o herramienta al instante (ej. `tls`, `wireshark`, `cgroups`, `ens`).
+
+---
+
+## 🎯 Público Objetivo y Nivel
+
+> ⚠️ **Aviso previo:** Estos apuntes están orientados a personas que ya cuentan con una **base mínima en informática, redes y desarrollo/sistemas** (por ejemplo, nociones básicas de HTML, HTTP, redes IP o Linux). Si no se dispone de esa base previa, algunos temas como HTTPS/TLS o el análisis de tráfico pueden resultar difíciles de seguir.
 
 ---
 
 ## 🗂️ Estructura del Repositorio
 
-La arquitectura del repositorio sigue una jerarquía por dominios generales y subtemas específicos, acompañada de una carpeta `assets/` en espejo para diagramas e imágenes:
+El repositorio se organiza por **dominios tecnológicos** y subtemas específicos, con una carpeta `assets/` en espejo para guardar diagramas o imágenes asociadas a cada tema. Ejemplo orientativo de la organización:
 
 ```text
 apuntes/
-├── assets/                          # Imágenes, esquemas y diagramas (estructura espejo)
-│   ├── ciberseguridad/
-│   │   ├── blue-team/
-│   │   └── normativa/
-│   │       └── marcos/
+├── assets/                     # Imágenes y diagramas (estructura espejo)
 │   ├── linux/
-│   │   ├── contenedores/
-│   │   └── procesos/
 │   └── web-y-redes/
 │       └── http/
-├── ciberseguridad/
-│   ├── blue-team/
-│   │   └── wireshark.md
-│   └── normativa/
-│       ├── marcos-regulatorios.md   # Índice y tabla comparativa de marcos
-│       └── marcos/
-│           ├── iso-27001.md
-│           ├── ens.md
-│           ├── rgpd.md
-│           ├── nis2.md
-│           ├── cis.md
-│           ├── nist.md
-│           └── soc-ii.md
-├── linux/
-│   ├── contenedores/
-│   │   └── namespaces.md
-│   └── procesos/
-│       └── cgroups.md
+├── linux/                      # Dominio principal
+│   └── procesos/               # Subtema
+│       └── cgroups.md          # Apunte en kebab-case
 ├── web-y-redes/
 │   └── http/
 │       └── tls-ssl.md
+├── ...                         # Resto de dominios (ciberseguridad/, etc.)
+├── INDICE.md                   # Listado completo y buscable de apuntes
 └── README.md
 ```
 
 ---
 
-## 🗺️ Índice de Contenidos
+## 🧭 Dominios Principales
 
-| Categoría / Dominio | Tema / Subtema | Apunte | Descripción |
-| :--- | :--- | :--- | :--- |
-| 🐧 **Linux** | **Contenedores** | [Namespaces](linux/contenedores/namespaces.md) | Network namespaces, tipos, aislamiento y base de los contenedores. |
-| 🐧 **Linux** | **Procesos** | [cgroups](linux/procesos/cgroups.md) | Control Groups: limitación de recursos para procesos y contenedores. |
-| 🔒 **Ciberseguridad** | **Blue Team** | [Wireshark](ciberseguridad/blue-team/wireshark.md) | Filtros de análisis, detección de escaneos, C2, PsExec, XXE y SMB. |
-| 🔒 **Ciberseguridad** | **Normativas y Marcos** | [Índice de Marcos Regulatorios](ciberseguridad/normativa/marcos-regulatorios.md) | Tabla comparativa de todos los marcos y enlace a cada uno. |
-| 🔒 **Ciberseguridad** | **Normativas y Marcos** | [ISO 27001 y SGSI](ciberseguridad/normativa/marcos/iso-27001.md) | Norma internacional, SGSI, cláusulas 4–10 y ciclo PDCA. |
-| 🔒 **Ciberseguridad** | **Normativas y Marcos** | [ENS](ciberseguridad/normativa/marcos/ens.md) | Esquema Nacional de Seguridad, DICAT, medidas y refuerzos. |
-| 🔒 **Ciberseguridad** | **Normativas y Marcos** | [RGPD, LOPDGDD y AEPD](ciberseguridad/normativa/marcos/rgpd.md) | Protección de datos personales y derechos ARCO+. |
-| 🔒 **Ciberseguridad** | **Normativas y Marcos** | [NIS 2](ciberseguridad/normativa/marcos/nis2.md) | Directiva europea para infraestructuras y servicios críticos. |
-| 🔒 **Ciberseguridad** | **Normativas y Marcos** | [CIS Controls y Benchmarks](ciberseguridad/normativa/marcos/cis.md) | Buenas prácticas técnicas y guías de bastionado. |
-| 🔒 **Ciberseguridad** | **Normativas y Marcos** | [NIST](ciberseguridad/normativa/marcos/nist.md) | CSF 2.0, SP 800-53 y SP 800-171. |
-| 🔒 **Ciberseguridad** | **Normativas y Marcos** | [SOC II](ciberseguridad/normativa/marcos/soc-ii.md) | Informe de auditoría para proveedores de servicios tecnológicos. |
-| 🌐 **Web y Redes** | **HTTP & Seguridad** | [TLS / SSL](web-y-redes/http/tls-ssl.md) | Cifrado, Handshake TLS, certificados y TLS Inspection. |
-
-
+| Dominio | Contenido principal | Acceso rápido |
+| :--- | :--- | :--- |
+| 🐧 **Linux** | Kernel, namespaces, contenedores y gestión de procesos (`cgroups`). | [Ver en el índice](INDICE.md) |
+| 🔒 **Ciberseguridad** | Blue Team (Wireshark) y marcos normativos (ISO 27001, ENS, RGPD, NIS 2, CIS, NIST, SOC II). | [Ver en el índice](INDICE.md) |
+| 🌐 **Web y Redes** | Protocolos web, cifrado y seguridad en comunicaciones (TLS / SSL, HTTPS). | [Ver en el índice](INDICE.md) |
 
 ---
 
 ## 📝 Convenciones de Estilo
 
 - **Formato:** Todo el contenido está escrito en Markdown estándar.
-- **Diagramas:** Se utilizan diagramas de [Mermaid.js](https://mermaid.js.org/) para explicaciones visuales interactiva (Handshakes, arquitecturas, flujos).
-- **Nomenclatura:** Archivos y carpetas nombrados en `kebab-case` (`tls-ssl.md`, `cookies-y-sesiones.md`).
+- **Diagramas:** Se utilizan diagramas de [Mermaid.js](https://mermaid.js.org/) para explicaciones visuales interactivas (Handshakes, arquitecturas, flujos).
+- **Nomenclatura:** Archivos y carpetas nombrados en `kebab-case` (`tls-ssl.md`, `marcos-regulatorios.md`).
