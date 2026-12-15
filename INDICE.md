@@ -19,11 +19,27 @@ Catálogo centralizado de todos los apuntes disponibles en el repositorio.
 
 ## 🔒 Ciberseguridad
 
+### 🧩 Fundamentos
+
+| Tema | Apunte | Descripción | Palabras clave |
+| :--- | :--- | :--- | :--- |
+| **Riesgos y Dominios** | [Cálculo de Riesgo y Dominios](ciberseguridad/fundamentos/dominios-y-riesgo.md) | Fórmula básica de riesgo y dominios de amenaza, usuarios, aplicación y nube. | `riesgo`, `probabilidad`, `impacto`, `dominio`, `amenaza`, `usuarios`, `aplicacion`, `sistemas criticos`, `nube privada`, `nube publica` |
+
+### ⚔️ Amenazas y Vulnerabilidades
+
+| Tema | Apunte | Descripción | Palabras clave |
+| :--- | :--- | :--- | :--- |
+| **Malware** | [Tipos de Malware](ciberseguridad/amenazas/malware.md) | Virus, gusanos, troyanos, bomba lógica, keyloggers y grayware. | `malware`, `virus`, `gusano`, `worm`, `troyano`, `trojan`, `bomba logica`, `logic bomb`, `keylogger`, `grayware`, `trackeo`, `pup` |
+| **Red y Wi-Fi** | [Ataques de Red, Spoofing y Wi-Fi](ciberseguridad/amenazas/ataques-de-red.md) | DoS/DDoS, ICMP flood, ARP vs MAC spoofing, MitM/MitMo, EMI/RFI y WEP/WPA/WPA2/WPA3. | `dos`, `ddos`, `botnet`, `icmp`, `arp spoofing`, `mac spoofing`, `mitm`, `mitmo`, `emi`, `rfi`, `wep`, `wpa`, `wpa2`, `wpa3` |
+| **Software y Web** | [Inyecciones y Buffer Overflow](ciberseguridad/amenazas/inyecciones-y-vulnerabilidades.md) | Ataques SQLi, XSS, XMLi, LDAPi, DLLi y desbordamiento de búfer. | `sqli`, `xss`, `xmli`, `ldapi`, `dlli`, `inyeccion`, `desbordamiento de bufer`, `buffer overflow`, `memoria` |
+| **Factor Humano** | [Ingeniería Social](ciberseguridad/amenazas/ingenieria-social.md) | Vishing, SMiShing, quid pro quo, pretexto, fraude de identidad, shoulder surfing y tailgating. | `ingenieria social`, `vishing`, `smishing`, `phishing`, `quid pro quo`, `pretexto`, `pretexting`, `fraude de identidad`, `impersonation`, `shoulder surfing`, `tailgating` |
+
 ### 🛡️ Blue Team
 
 | Tema | Apunte | Descripción | Palabras clave |
 | :--- | :--- | :--- | :--- |
 | **Análisis de Red** | [Wireshark para Blue Team](ciberseguridad/blue-team/wireshark.md) | Estadísticas, filtros de análisis por protocolo y detección de amenazas en capturas `.pcap`. | `wireshark`, `pcap`, `conversations`, `syn`, `ack`, `rst`, `escaneo`, `c2`, `xxe`, `psexec`, `smb`, `smb2`, `ntlm`, `http.authbasic`, `base64`, `mysql`, `tls` |
+| **Inteligencia y Detección** | [APT, IoC vs IoA y AIS](ciberseguridad/blue-team/indicadores-y-apt.md) | Amenazas persistentes avanzadas, diferencia entre IoC e IoA e intercambio automatizado AIS. | `apt`, `amenaza persistente avanzada`, `ioc`, `ioa`, `indicator of compromise`, `indicator of attack`, `ais`, `cisa` |
 
 ### 📜 Normativa y Marcos Regulatorios
 
