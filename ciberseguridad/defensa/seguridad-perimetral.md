@@ -29,5 +29,5 @@ Son los **"amigos gemelos"** que suelen acompañar a firewalls y dispositivos de
 
 | Herramienta | Qué hace básicamente |
 | :--- | :--- |
-| **IPS** (*Intrusion Prevention System*) | Analiza el tráfico de red en tiempo real buscando patrones de ataque y **bloquea activamente** los paquetes maliciosos antes de que lleguen a su destino. |
+| **IPS** (*Intrusion Prevention System*) | Analiza el tráfico de red en tiempo real buscando patrones de ataque y **bloquea activamente** los paquetes maliciosos antes de que lleguen a su destino (ver [arquitectura SOC](../blue-team/soc.md)). |
 | **AMP** (*Advanced Malware Protection*) | Protección avanzada frente a malware (en red o endpoints) que analiza archivos sospechosos, comportamientos y reputación para frenar amenazas que los antivirus clásicos no ven. |

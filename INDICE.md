@@ -25,18 +25,20 @@ Catálogo centralizado de todos los apuntes disponibles en el repositorio.
 | :--- | :--- | :--- | :--- |
 | **Riesgos** | [Gestión de Riesgos](ciberseguridad/fundamentos/riesgos.md) | Activo, vulnerabilidad, amenaza y fórmula básica de riesgo. | `activo`, `vulnerabilidad`, `amenaza`, `riesgo`, `probabilidad`, `impacto` |
 | **Dominios** | [Dominios de Seguridad](ciberseguridad/fundamentos/dominios-seguridad.md) | Dominios de amenaza, usuarios, aplicación y nube (pública y privada). | `dominio`, `amenaza`, `usuarios`, `aplicacion`, `sistemas criticos`, `nube privada`, `nube publica` |
+| **Criptografía** | [Hash, Checksum y HMAC](ciberseguridad/fundamentos/criptografia.md) | Control de integridad y autenticidad de mensajes mediante hash, checksum y HMAC. | `criptografia`, `hash`, `sha-256`, `checksum`, `hmac`, `integridad`, `autenticidad` |
 
 ### 🛡️ Defensa y Buenas Prácticas
 
 | Tema | Apunte | Descripción | Palabras clave |
 | :--- | :--- | :--- | :--- |
 | **Perímetro y Estrategia** | [Seguridad Perimetral](ciberseguridad/defensa/seguridad-perimetral.md) | Defensa en profundidad, mínimo privilegio, segmentación, DMZ, IPS y AMP. | `seguridad perimetral`, `defensa en profundidad`, `minimo privilegio`, `segmentacion`, `dmz`, `ips`, `amp` |
+| **Acceso e Identidad** | [Control de Acceso e Identidad](ciberseguridad/defensa/control-acceso.md) | AAA, políticas Zero Trust, ACLs, modelos DAC/MAC/RBAC/ABAC/RuBAC/TAC/NAC e identidad federada. | `aaa`, `autenticacion`, `autorizacion`, `accounting`, `zero trust`, `acl`, `dac`, `mac`, `rbac`, `abac`, `rubac`, `tac`, `nac`, `identidad federada`, `sso` |
 | **Protocolos** | [Protocolos Seguros de Red](ciberseguridad/defensa/protocolos-seguros.md) | Alternativas cifradas (SSH, HTTPS, SFTP, POP3S, S/MIME, SNMPv3) y seguridad VoIP. | `ssh`, `telnet`, `https`, `sftp`, `ftp`, `snmpv3`, `s/mime`, `pop3s`, `voip` |
 | **Wi-Fi** | [Seguridad en Redes Wi-Fi](ciberseguridad/defensa/seguridad-wifi.md) | Medidas prácticas (evitar WEP/WPS, usar WPA2/WPA3), EAP, 802.1X, RADIUS y Mutual Authentication. | `wifi`, `wpa2`, `wpa3`, `wps`, `wep`, `eap`, `802.1x`, `radius`, `mutual authentication` |
 | **IoT** | [Sistemas IoT y Embebidos](ciberseguridad/defensa/iot.md) | Riesgos de los dispositivos IoT/embebidos y buenas prácticas de protección y segmentación. | `iot`, `embebidos`, `camaras ip`, `firmware`, `botnet`, `vlan` |
 | **Movilidad** | [Dispositivos Móviles y BYOD](ciberseguridad/defensa/dispositivos-moviles.md) | Políticas BYOD y riesgos de root (Android) y jailbreak (iOS). | `byod`, `dispositivos moviles`, `jailbreak`, `root`, `sandbox`, `vpn` |
 | **Aplicaciones** | [Seguridad en Aplicaciones](ciberseguridad/defensa/seguridad-aplicaciones.md) | OWASP Top 10, control de sesiones, 2FA, validación de entradas (DNI/ISBN), SDKs y ofuscación. | `owasp`, `owasp top 10`, `2fa`, `session timeout`, `validacion`, `dni`, `isbn`, `sdk`, `ofuscacion` |
-| **Bases de Datos** | [Seguridad en Bases de Datos](ciberseguridad/defensa/seguridad-bases-datos.md) | Normalización, stored procedures y control de integridad con hashes y checksums. | `bases de datos`, `normalizacion`, `stored procedure`, `hash`, `checksum`, `integridad` |
+| **Bases de Datos** | [Seguridad en Bases de Datos](ciberseguridad/defensa/seguridad-bases-datos.md) | Normalización, stored procedures y verificación de integridad en BD. | `bases de datos`, `normalizacion`, `stored procedure`, `integridad`, `sqli` |
 | **Disponibilidad** | [Disponibilidad y Alta Disponibilidad](ciberseguridad/defensa/disponibilidad.md) | Regla de los 5 nueves, redundancia N+1, STP en red local, HVAC y backups. | `disponibilidad`, `alta disponibilidad`, `5 nueves`, `99.999`, `redundancia`, `n+1`, `stp`, `spanning tree`, `hvac`, `backups`, `copias de seguridad` |
 
 ### ⚔️ Amenazas y Vulnerabilidades
@@ -53,8 +55,9 @@ Catálogo centralizado de todos los apuntes disponibles en el repositorio.
 | Tema | Apunte | Descripción | Palabras clave |
 | :--- | :--- | :--- | :--- |
 | **Análisis de Red** | [Wireshark para Blue Team](ciberseguridad/blue-team/wireshark.md) | Estadísticas, filtros de análisis por protocolo y detección de amenazas en capturas `.pcap`. | `wireshark`, `pcap`, `conversations`, `syn`, `ack`, `rst`, `escaneo`, `c2`, `xxe`, `psexec`, `smb`, `smb2`, `ntlm`, `http.authbasic`, `base64`, `mysql`, `tls` |
-| **Detección** | [Detección de Amenazas](ciberseguridad/blue-team/deteccion-amenazas.md) | Registros de actividad (logs), sniffers, honeypots y sumideros DNS. | `logs`, `registros`, `sniffers`, `honeypot`, `sumidero dns`, `dns sinkhole`, `deteccion` |
+| **Detección** | [Detección de Amenazas](ciberseguridad/blue-team/deteccion-amenazas.md) | Registros de actividad (logs), Syslog (`PRI`), sniffers, honeypots y sumideros DNS. | `logs`, `registros`, `syslog`, `pri`, `facility`, `severity`, `sniffers`, `honeypot`, `sumidero dns`, `dns sinkhole`, `deteccion` |
 | **Ciberinteligencia** | [Inteligencia de Amenazas](ciberseguridad/blue-team/inteligencia-amenazas.md) | APT, diferencia entre IoC e IoA e intercambio automatizado AIS (CISA). | `apt`, `amenaza persistente avanzada`, `ioc`, `ioa`, `indicator of compromise`, `indicator of attack`, `ais`, `cisa` |
+| **Operaciones (SOC)** | [SOC — Elementos y Flujo de Alertas](ciberseguridad/blue-team/soc.md) | SIEM, IDS (Snort), IPS, EDR, SOAR, diagrama de red, port mirroring y fases de detección/análisis. | `soc`, `siem`, `ids`, `ips`, `edr`, `soar`, `snort`, `port mirroring`, `alertas`, `falsos positivos` |
 
 ### 📜 Normativa y Marcos Regulatorios
 
