@@ -1,4 +1,4 @@
-# 💉 Inyecciones y Vulnerabilidades de Software
+# 💉 Vulnerabilidades de Software
 
 Fallos habituales en aplicaciones web y software que permiten a un atacante alterar el flujo normal de ejecución, leer datos no autorizados o ejecutar código malicioso.
 

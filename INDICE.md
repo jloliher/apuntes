@@ -23,7 +23,21 @@ Catálogo centralizado de todos los apuntes disponibles en el repositorio.
 
 | Tema | Apunte | Descripción | Palabras clave |
 | :--- | :--- | :--- | :--- |
-| **Riesgos y Dominios** | [Cálculo de Riesgo y Dominios](ciberseguridad/fundamentos/dominios-y-riesgo.md) | Fórmula básica de riesgo y dominios de amenaza, usuarios, aplicación y nube. | `riesgo`, `probabilidad`, `impacto`, `dominio`, `amenaza`, `usuarios`, `aplicacion`, `sistemas criticos`, `nube privada`, `nube publica` |
+| **Riesgos** | [Gestión de Riesgos](ciberseguridad/fundamentos/riesgos.md) | Activo, vulnerabilidad, amenaza y fórmula básica de riesgo. | `activo`, `vulnerabilidad`, `amenaza`, `riesgo`, `probabilidad`, `impacto` |
+| **Dominios** | [Dominios de Seguridad](ciberseguridad/fundamentos/dominios-seguridad.md) | Dominios de amenaza, usuarios, aplicación y nube (pública y privada). | `dominio`, `amenaza`, `usuarios`, `aplicacion`, `sistemas criticos`, `nube privada`, `nube publica` |
+
+### 🛡️ Defensa y Buenas Prácticas
+
+| Tema | Apunte | Descripción | Palabras clave |
+| :--- | :--- | :--- | :--- |
+| **Perímetro y Estrategia** | [Seguridad Perimetral](ciberseguridad/defensa/seguridad-perimetral.md) | Defensa en profundidad, mínimo privilegio, segmentación, DMZ, IPS y AMP. | `seguridad perimetral`, `defensa en profundidad`, `minimo privilegio`, `segmentacion`, `dmz`, `ips`, `amp` |
+| **Protocolos** | [Protocolos Seguros de Red](ciberseguridad/defensa/protocolos-seguros.md) | Alternativas cifradas (SSH, HTTPS, SFTP, POP3S, S/MIME, SNMPv3) y seguridad VoIP. | `ssh`, `telnet`, `https`, `sftp`, `ftp`, `snmpv3`, `s/mime`, `pop3s`, `voip` |
+| **Wi-Fi** | [Seguridad en Redes Wi-Fi](ciberseguridad/defensa/seguridad-wifi.md) | Medidas prácticas (evitar WEP/WPS, usar WPA2/WPA3), EAP, 802.1X, RADIUS y Mutual Authentication. | `wifi`, `wpa2`, `wpa3`, `wps`, `wep`, `eap`, `802.1x`, `radius`, `mutual authentication` |
+| **IoT** | [Sistemas IoT y Embebidos](ciberseguridad/defensa/iot.md) | Riesgos de los dispositivos IoT/embebidos y buenas prácticas de protección y segmentación. | `iot`, `embebidos`, `camaras ip`, `firmware`, `botnet`, `vlan` |
+| **Movilidad** | [Dispositivos Móviles y BYOD](ciberseguridad/defensa/dispositivos-moviles.md) | Políticas BYOD y riesgos de root (Android) y jailbreak (iOS). | `byod`, `dispositivos moviles`, `jailbreak`, `root`, `sandbox`, `vpn` |
+| **Aplicaciones** | [Seguridad en Aplicaciones](ciberseguridad/defensa/seguridad-aplicaciones.md) | OWASP Top 10, control de sesiones, 2FA, validación de entradas (DNI/ISBN), SDKs y ofuscación. | `owasp`, `owasp top 10`, `2fa`, `session timeout`, `validacion`, `dni`, `isbn`, `sdk`, `ofuscacion` |
+| **Bases de Datos** | [Seguridad en Bases de Datos](ciberseguridad/defensa/seguridad-bases-datos.md) | Normalización, stored procedures y control de integridad con hashes y checksums. | `bases de datos`, `normalizacion`, `stored procedure`, `hash`, `checksum`, `integridad` |
+| **Disponibilidad** | [Disponibilidad y Alta Disponibilidad](ciberseguridad/defensa/disponibilidad.md) | Regla de los 5 nueves, redundancia N+1, STP en red local, HVAC y backups. | `disponibilidad`, `alta disponibilidad`, `5 nueves`, `99.999`, `redundancia`, `n+1`, `stp`, `spanning tree`, `hvac`, `backups`, `copias de seguridad` |
 
 ### ⚔️ Amenazas y Vulnerabilidades
 
@@ -31,7 +45,7 @@ Catálogo centralizado de todos los apuntes disponibles en el repositorio.
 | :--- | :--- | :--- | :--- |
 | **Malware** | [Tipos de Malware](ciberseguridad/amenazas/malware.md) | Virus, gusanos, troyanos, bomba lógica, keyloggers y grayware. | `malware`, `virus`, `gusano`, `worm`, `troyano`, `trojan`, `bomba logica`, `logic bomb`, `keylogger`, `grayware`, `trackeo`, `pup` |
 | **Red y Wi-Fi** | [Ataques de Red, Spoofing y Wi-Fi](ciberseguridad/amenazas/ataques-de-red.md) | DoS/DDoS, ICMP flood, ARP vs MAC spoofing, MitM/MitMo, EMI/RFI y WEP/WPA/WPA2/WPA3. | `dos`, `ddos`, `botnet`, `icmp`, `arp spoofing`, `mac spoofing`, `mitm`, `mitmo`, `emi`, `rfi`, `wep`, `wpa`, `wpa2`, `wpa3` |
-| **Software y Web** | [Inyecciones y Buffer Overflow](ciberseguridad/amenazas/inyecciones-y-vulnerabilidades.md) | Ataques SQLi, XSS, XMLi, LDAPi, DLLi y desbordamiento de búfer. | `sqli`, `xss`, `xmli`, `ldapi`, `dlli`, `inyeccion`, `desbordamiento de bufer`, `buffer overflow`, `memoria` |
+| **Software y Web** | [Vulnerabilidades de Software](ciberseguridad/amenazas/vulnerabilidades-software.md) | Inyecciones (SQLi, XSS, XMLi, LDAPi, DLLi) y desbordamiento de búfer. | `sqli`, `xss`, `xmli`, `ldapi`, `dlli`, `inyeccion`, `desbordamiento de bufer`, `buffer overflow`, `memoria` |
 | **Factor Humano** | [Ingeniería Social](ciberseguridad/amenazas/ingenieria-social.md) | Vishing, SMiShing, quid pro quo, pretexto, fraude de identidad, shoulder surfing y tailgating. | `ingenieria social`, `vishing`, `smishing`, `phishing`, `quid pro quo`, `pretexto`, `pretexting`, `fraude de identidad`, `impersonation`, `shoulder surfing`, `tailgating` |
 
 ### 🛡️ Blue Team
@@ -39,7 +53,8 @@ Catálogo centralizado de todos los apuntes disponibles en el repositorio.
 | Tema | Apunte | Descripción | Palabras clave |
 | :--- | :--- | :--- | :--- |
 | **Análisis de Red** | [Wireshark para Blue Team](ciberseguridad/blue-team/wireshark.md) | Estadísticas, filtros de análisis por protocolo y detección de amenazas en capturas `.pcap`. | `wireshark`, `pcap`, `conversations`, `syn`, `ack`, `rst`, `escaneo`, `c2`, `xxe`, `psexec`, `smb`, `smb2`, `ntlm`, `http.authbasic`, `base64`, `mysql`, `tls` |
-| **Inteligencia y Detección** | [APT, IoC vs IoA y AIS](ciberseguridad/blue-team/indicadores-y-apt.md) | Amenazas persistentes avanzadas, diferencia entre IoC e IoA e intercambio automatizado AIS. | `apt`, `amenaza persistente avanzada`, `ioc`, `ioa`, `indicator of compromise`, `indicator of attack`, `ais`, `cisa` |
+| **Detección** | [Detección de Amenazas](ciberseguridad/blue-team/deteccion-amenazas.md) | Registros de actividad (logs), sniffers, honeypots y sumideros DNS. | `logs`, `registros`, `sniffers`, `honeypot`, `sumidero dns`, `dns sinkhole`, `deteccion` |
+| **Ciberinteligencia** | [Inteligencia de Amenazas](ciberseguridad/blue-team/inteligencia-amenazas.md) | APT, diferencia entre IoC e IoA e intercambio automatizado AIS (CISA). | `apt`, `amenaza persistente avanzada`, `ioc`, `ioa`, `indicator of compromise`, `indicator of attack`, `ais`, `cisa` |
 
 ### 📜 Normativa y Marcos Regulatorios
 

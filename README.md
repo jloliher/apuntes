@@ -42,7 +42,7 @@ apuntes/
 | Dominio | Contenido principal | Acceso rápido |
 | :--- | :--- | :--- |
 | 🐧 **Linux** | Kernel, namespaces, contenedores y gestión de procesos (`cgroups`). | [Ver en el índice](INDICE.md) |
-| 🔒 **Ciberseguridad** | Fundamentos, amenazas (malware, red, inyecciones, ingeniería social), Blue Team y marcos normativos. | [Ver en el índice](INDICE.md) |
+| 🔒 **Ciberseguridad** | Fundamentos, defensa y buenas prácticas, amenazas, Blue Team y marcos normativos. | [Ver en el índice](INDICE.md) |
 | 🌐 **Web y Redes** | Protocolos web, cifrado y seguridad en comunicaciones (TLS / SSL, HTTPS). | [Ver en el índice](INDICE.md) |
 
 ---

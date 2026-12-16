@@ -1,6 +1,6 @@
-# 📡 APT, Indicadores (IoC vs IoA) e Inteligencia de Amenazas
+# 📡 Inteligencia de Amenazas (APT, IoC, IoA y AIS)
 
-Conceptos clave de **Blue Team** y ciberinteligencia orientados a detectar ataques sofisticados, identificar rastros de intrusión y compartir amenazas de forma temprana.
+Conceptos clave de **Blue Team** y ciberinteligencia orientados a entender ataques sofisticados, identificar rastros de intrusión y compartir amenazas de forma temprana.
 
 ---
 
