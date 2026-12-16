@@ -16,6 +16,23 @@ Un **SOC** (*Security Operations Center*) es el centro neurálgico encargado de 
 
 > 💡 **Matiz sobre el SOAR:** automatiza tareas de respuesta, pero **no actúa de forma proactiva, sino reactiva** (reacciona cuando ya ha saltado una alerta previa).
 
+> 📝 **¿Y dónde queda el XDR?** Es probable que también hayas oído hablar del **XDR** junto a estas siglas. No está en la tabla de componentes principales porque **no es una pieza esencial ni independiente de un SOC** (es perfectamente prescindible): en realidad es un enfoque más moderno y comercial que mezcla funciones de **EDR, SIEM y SOAR**, y precisamente por esa mezcla merece una explicación aparte.
+
+---
+
+## 🔎 ¿Y qué es un XDR? (`XDR` vs `SIEM + SOAR`)
+
+El **XDR** (*Extended Detection and Response*) es básicamente una **evolución del EDR** que amplía su vista más allá del ordenador conectándose a fuentes externas de la empresa:
+
+- **¿Dónde está instalado cada parte?** El cerebro del XDR suele vivir en **la nube del fabricante** (una consola web central) y se alimenta desde dos frentes:
+  - **En los PCs y servidores:** se instala un **agente EDR** local en cada equipo.
+  - **Hacia el exterior (correo, nube y red):** no se instala nada en tu PC; los **conectores API** corren en la propia nube del XDR (o en un pequeño recolector interno para firewalls físicos) y leen directamente de servicios externos como Microsoft 365, Google Workspace, Azure, AWS u Okta. *(Si por privacidad o normativa limitas qué conectas, su visibilidad también se reduce).*
+- **¿Cómo actúa en la red sin ser un IPS?** Mediante **APIs** (órdenes automáticas entre programas): en el PC aísla directamente con su agente EDR, pero fuera del PC le pide a otra herramienta que actúe (por ejemplo, ordena al firewall bloquear una IP o al servidor de correo borrar un phishing).
+
+> 💡 **Realidad práctica frente al marketing:** el XDR solapa funciones del **SIEM** (cruzar datos de varias capas para evitar miles de alertas sueltas) y del **SOAR** (automatizar respuestas).
+> - **Por qué existe:** si una empresa usa todo del mismo ecosistema/fabricante y no quiere comerse la cabeza montando un SIEM + SOAR desde cero, el XDR le da un **"todo en uno"** ya cableado de fábrica.
+> - **En un SOC clásico:** sigue siendo prescindible; en entornos grandes con herramientas de distintas marcas no sustituye al SIEM (almacén general y auditorías) ni al SOAR (orquestador global), sino que convive enviando sus alertas al flujo **`XDR/sensores → SIEM → SOAR`**.
+
 ---
 
 ## 🗺️ Esquema de Red en un SOC

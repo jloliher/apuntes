@@ -57,7 +57,7 @@ Catálogo centralizado de todos los apuntes disponibles en el repositorio.
 | **Análisis de Red** | [Wireshark para Blue Team](ciberseguridad/blue-team/wireshark.md) | Estadísticas, filtros de análisis por protocolo y detección de amenazas en capturas `.pcap`. | `wireshark`, `pcap`, `conversations`, `syn`, `ack`, `rst`, `escaneo`, `c2`, `xxe`, `psexec`, `smb`, `smb2`, `ntlm`, `http.authbasic`, `base64`, `mysql`, `tls` |
 | **Detección** | [Detección de Amenazas](ciberseguridad/blue-team/deteccion-amenazas.md) | Registros de actividad (logs), Syslog (`PRI`), sniffers, honeypots y sumideros DNS. | `logs`, `registros`, `syslog`, `pri`, `facility`, `severity`, `sniffers`, `honeypot`, `sumidero dns`, `dns sinkhole`, `deteccion` |
 | **Ciberinteligencia** | [Inteligencia de Amenazas](ciberseguridad/blue-team/inteligencia-amenazas.md) | APT, diferencia entre IoC e IoA e intercambio automatizado AIS (CISA). | `apt`, `amenaza persistente avanzada`, `ioc`, `ioa`, `indicator of compromise`, `indicator of attack`, `ais`, `cisa` |
-| **Operaciones (SOC)** | [SOC — Elementos y Flujo de Alertas](ciberseguridad/blue-team/soc.md) | SIEM, IDS (Snort), IPS, EDR, SOAR, diagrama de red, port mirroring y fases de detección/análisis. | `soc`, `siem`, `ids`, `ips`, `edr`, `soar`, `snort`, `port mirroring`, `alertas`, `falsos positivos` |
+| **Operaciones (SOC)** | [SOC — Elementos y Flujo de Alertas](ciberseguridad/blue-team/soc.md) | SIEM, IDS (Snort), IPS, EDR, SOAR, diagrama de red, fases de detección y comparativa con XDR. | `soc`, `siem`, `ids`, `ips`, `edr`, `soar`, `xdr`, `snort`, `port mirroring`, `alertas`, `falsos positivos` |
 
 ### 📜 Normativa y Marcos Regulatorios
 
