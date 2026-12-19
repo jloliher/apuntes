@@ -46,4 +46,4 @@ flowchart LR
 
 - [ENS](ens.md) — Transposición española más próxima al espíritu de NIS 2.
 - [RGPD](rgpd.md) — Marco de protección de datos personales que NIS 2 complementa.
-- [ISO 27001](iso-27001.md) — Estándar de gestión de seguridad usado como referencia técnica.
+- [ISO 27001](iso-27000.md) — Estándar de gestión de seguridad usado como referencia técnica.

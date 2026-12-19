@@ -28,6 +28,8 @@ Los 18 controles se agrupan en áreas como:
 - Protección de datos y correo electrónico.
 - Gestión de vulnerabilidades y respuesta a incidentes.
 
+> 📝 **Clasificación clásica (versión 7):** En apuntes o guías anteriores también verás los controles divididos en **3 categorías**: **Básicos** (*Basic*), **Fundamentales** (*Foundational*) y **Organizacionales** (*Organizational*). En la **v8**, el CIS simplificó este esquema pasando a los 18 controles actuales priorizados mediante los grupos **IG1, IG2 e IG3**.
+
 ---
 
 ## 📖 CIS Benchmarks

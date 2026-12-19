@@ -25,4 +25,4 @@ $$\text{Riesgo} = \text{Probabilidad} \times \text{Impacto}$$
 - **Probabilidad:** lo fácil o frecuente que es que una amenaza ocurra o explote una vulnerabilidad.
 - **Impacto:** el daño económico, operativo, legal o reputacional que sufriría la organización si llegara a ocurrir.
 
-> 💡 **Por qué importa:** Un fallo muy grave pero casi imposible de explotar puede tener menos prioridad que un fallo de impacto medio que ocurre todos los días. Este cálculo es la base de las matrices de riesgos usadas en marcos como [ISO 27001](../normativa/marcos/iso-27001.md) o el [ENS](../normativa/marcos/ens.md).
+> 💡 **Por qué importa:** Un fallo muy grave pero casi imposible de explotar puede tener menos prioridad que un fallo de impacto medio que ocurre todos los días. Este cálculo es la base de las matrices de riesgos usadas en marcos como [ISO 27001](../normativa/marcos/iso-27000.md) o el [ENS](../normativa/marcos/ens.md).
